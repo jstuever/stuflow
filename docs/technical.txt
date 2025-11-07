@@ -1,0 +1,16 @@
+Data Structures:
+  Channel - a single input stream. (feature, diode)
+  Sample - a single point in time observation of all channels. (feature vector, record, case, tuple)
+  Event - a continuous time series of samples representing a single action, mark, or label.
+  Session - one or more events captured in the same stream.
+
+Hardware Specs:
+  - Cyton Daisy:
+    channels:
+	package_num: 0
+	eeg: 1-16
+	accel: 17-19
+	data type: 20
+	other: 21-26
+	analog: 27-29
+	timestamp: 30
